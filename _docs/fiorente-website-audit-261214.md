@@ -19,7 +19,7 @@ Lab scores vary run to run by a few points; LCP and page weight are the numbers 
 Before/after test on identical local servers (mobile, homepage): LCP 23.0 s → 5.8 s; page weight 5.6 MB → 1.1 MB. Services page: LCP 11.7 s → 6.4 s, 2.5 MB → 1.3 MB.
 
 1. **Images:** recompressed 17 oversized WebP images (same filenames, max 1920 px wide). 13.1 MB → 1.1 MB in total, no visible quality loss. The homepage hero alone went from 2.2 MB to 95 KB.
-2. **Page titles:** replaced generic titles ("Home", "Services") with descriptive ones, e.g. "Financial Planner Sunshine Coast | Fiorente Advisory".
+2. **Page titles:** replaced generic titles ("Home", "Services") with descriptive, locally targeted ones (see decisions below).
 3. **Social sharing / canonical:** added canonical URLs, Open Graph title, description, URL and locale; made share-image URLs absolute so LinkedIn and Facebook previews work.
 4. **Structured data:** added `FinancialService` schema (name, address, phone, email, socials) to the homepage for Google local results.
 5. **404 page:** added `404.html`. Previously, missing pages showed GitHub's generic "Page not found" page. Error pages are now `noindex`.
@@ -28,14 +28,17 @@ Before/after test on identical local servers (mobile, homepage): LCP 23.0 s → 
 8. **Accuracy:** privacy page description named the old licensee (Millennium3); now names Centrepoint Alliance, matching the rest of the site.
 9. **Clean-up:** removed `.htaccess` (GitHub Pages ignores it, and it contradicted the live redirect by forcing `www`) and photos of a former staff member that were still publicly reachable.
 
-## Needs Ash's input
+## Decisions received (Dave, 14-12-2026) and applied
 
-1. **Superseded FSGs are still public.** 13 old PDFs in `assets/files/` are no longer linked but can still be downloaded, including FSGs for former advisers (Natalie Williams, Joel Townsend) and 2022–2024 versions. Recommend deleting them once Ash confirms copies are retained in the compliance records.
-2. **Jodie Maguire.** Her FSG is linked in the footer of every page, but she is not on the About Us page. Confirm whether she is current. [UNCERTAIN]
-3. **Two different Google Maps links.** The header pin icon points to an older "Fiorente Advisory" map listing at a different location; the address text points to Capital Place, Birtinya. Confirm the correct Google Business Profile so both can use one link.
-4. **"$17.5 billion in lost superannuation"** (homepage and Insights meta descriptions). Verify against the current ATO figure or remove. [UNCERTAIN] — not checked.
-5. **How We Work page:** the breadcrumb reads "Home > About You". Wording fix needed.
-6. **New page titles:** approve the wording, or supply preferred keywords (e.g. "financial adviser Birtinya").
+- **Departed advisers:** removed Jodie Maguire's FSG button from every page and deleted the FSG PDFs for Jodie Maguire, Natalie Williams and Joel Townsend, plus Joel's adviser profile guide and Jodie's unused photo.
+- **Map link:** every map link (header pin, header address, footer) now points to the Fiorente Advisory Google Business listing. The two old goo.gl short links are gone.
+- **Search terms:** page titles now include local terms ("financial adviser", "Birtinya", "Sunshine Coast"), e.g. "Financial Adviser Birtinya, Sunshine Coast | Fiorente Advisory".
+
+## Still open
+
+1. **Superseded FSGs for current advisers.** Older Ash Dowie and Tim Renouf FSGs (2022–2024) are unlinked but still downloadable. Delete once Ash confirms copies are held in the compliance records.
+2. **"$17.5 billion in lost superannuation"** (homepage and Insights meta descriptions). Verify against the current ATO figure or remove. [UNCERTAIN] — not checked.
+3. **How We Work page:** the breadcrumb reads "Home > About You". Wording fix needed.
 
 ## Next quick wins (January–February 2027)
 

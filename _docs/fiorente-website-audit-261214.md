@@ -38,7 +38,11 @@ Before/after test on identical local servers (mobile, homepage): LCP 23.0 s → 
 ## Still open
 
 1. **"$17.5 billion in lost superannuation"** (homepage and Insights meta descriptions). Verify against the current ATO figure or remove. [UNCERTAIN] — not checked.
-2. **How We Work page:** the breadcrumb reads "Home > About You". Wording fix needed.
+2. **Old FSGs in Git history:** removed from the website, but still reachable in the public repository's history. The repository stays public because GitHub Free cannot publish Pages from a private repository. Raise with Ash in the January report.
+
+## Scheduled for January 2027
+
+- **How We Work breadcrumb:** change "Home > About You" to "Home > How We Work" on the How We Work page, and point the second link to the How We Work page instead of About You (`how-we-work.html`, line 152).
 
 ## Next quick wins (January–February 2027)
 

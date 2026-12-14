@@ -31,14 +31,14 @@ Before/after test on identical local servers (mobile, homepage): LCP 23.0 s → 
 ## Decisions received (Dave, 14-12-2026) and applied
 
 - **Departed advisers:** removed Jodie Maguire's FSG button from every page and deleted the FSG PDFs for Jodie Maguire, Natalie Williams and Joel Townsend, plus Joel's adviser profile guide and Jodie's unused photo.
+- **Superseded FSGs:** deleted 8 older Ash Dowie and Tim Renouf FSGs (2022–2024). Only the current FSGs (Ash 2/6-Dec-2024, Tim 2-Dec/27-Nov-2024) and the FSG brochure remain. Note: the repository is public, so deleted files remain in its Git history.
 - **Map link:** every map link (header pin, header address, footer) now points to the Fiorente Advisory Google Business listing. The two old goo.gl short links are gone.
 - **Search terms:** page titles now include local terms ("financial adviser", "Birtinya", "Sunshine Coast"), e.g. "Financial Adviser Birtinya, Sunshine Coast | Fiorente Advisory".
 
 ## Still open
 
-1. **Superseded FSGs for current advisers.** Older Ash Dowie and Tim Renouf FSGs (2022–2024) are unlinked but still downloadable. Delete once Ash confirms copies are held in the compliance records.
-2. **"$17.5 billion in lost superannuation"** (homepage and Insights meta descriptions). Verify against the current ATO figure or remove. [UNCERTAIN] — not checked.
-3. **How We Work page:** the breadcrumb reads "Home > About You". Wording fix needed.
+1. **"$17.5 billion in lost superannuation"** (homepage and Insights meta descriptions). Verify against the current ATO figure or remove. [UNCERTAIN] — not checked.
+2. **How We Work page:** the breadcrumb reads "Home > About You". Wording fix needed.
 
 ## Next quick wins (January–February 2027)
 
